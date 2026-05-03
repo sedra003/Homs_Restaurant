@@ -1,0 +1,162 @@
+﻿@charset "UTF-8";
+
+/* إعدادات عامة للخطوط والخلفية */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    direction: rtl; /* لضمان الاتجاه العربي */
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ترويسة الصفحة */
+header {
+    text-align: center;
+    background-color: #e67e22; /* لون برتقالي جذاب */
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* قائمة التنقل */
+nav {
+    text-align: center;
+    margin-bottom: 25px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d35400;
+    font-weight: bold;
+    padding: 8px 15px;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #e67e22;
+    color: white;
+    border-radius: 4px;
+}
+
+/* تنسيق الجداول (الوجبات والطلاب) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f8f8f8;
+    color: #e67e22;
+}
+
+/* تنسيق تفاصيل الوجبة (التي تظهر وتختفي) */
+.details {
+    background-color: #fff9f0;
+    padding: 20px;
+    border: 1px dashed #e67e22;
+    border-radius: 8px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.meal-img {
+    margin-top: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 250px;
+    height: auto;
+}
+
+/* تنسيق الفورم (النماذج) */
+.form-group {
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="text"], 
+input[type="date"],
+input[type="tel"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* لضمان عدم خروج الحقول عن الإطار */
+    font-size: 14px;
+}
+
+/* تنسيق الأزرار */
+button, .btn-next, .btn-submit {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-size: 16px;
+    padding: 12px 25px;
+}
+
+/* زر المتابعة والإرسال */
+.btn-next, .btn-submit, button[type="submit"] {
+    background-color: #27ae60;
+    color: white;
+}
+
+.btn-next:hover, .btn-submit:hover, button[type="submit"]:hover {
+    background-color: #219150;
+}
+
+/* زر الإرسال في صفحة التأكيد ليأخذ العرض الكامل */
+.btn-submit {
+    width: 100%;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* زر العرض داخل الجدول */
+td button {
+    background-color: #3498db;
+    color: white;
+    padding: 5px 15px;
+    font-size: 14px;
+}
+
+td button:hover {
+    background-color: #2980b9;
+}
+
+/* تذييل الصفحة */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+    font-size: 0.9em;
+}

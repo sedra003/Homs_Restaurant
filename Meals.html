@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الوجبات - مطعم لؤلؤة حمص</title>
+    <link rel="stylesheet" href="Style.css">
+    <script>
+        function toggleDetails(id) {
+            var element = document.getElementById(id);
+            element.style.display = (element.style.display === "none") ? "table-row" : "none";
+        }
+    </script>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header style="background-color: #ff8c00; color: white; text-align: center; padding: 20px;">
+            <h1>قائمة وجبات لؤلؤة حمص</h1>
+        </header>
+
+        <nav class="sub-nav">
+            <a href="home.html">الرئيسية</a>
+            <a href="AboutUs.html">من نحن</a>
+            <a href="Meals.html" class="active">الوجبات</a>
+        </nav>
+
+        <div class="content-container" style="padding: 20px;">
+            <table border="1" style="width: 100%; border-collapse: collapse; text-align: center; margin-bottom: 30px;">
+                <thead>
+                    <tr style="background-color: #fff3e0;">
+                        <th>اختيار</th>
+                        <th>التفاصيل</th>
+                        <th>السعر (ل.س)</th>
+                        <th>الوجبة</th>
+                        <th>الرمز</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><input type="checkbox"></td><td><button onclick="toggleDetails('d1')">عرض</button></td><td>110000</td><td>سمك بوري مشوي</td><td>SF-001</td></tr>
+                    <tr id="d1" style="display: none;"><td colspan="5"><img src="images/fish.jpg" width="180"><br><b>التفاصيل:</b> سمك طازج مشوي مع الليمون والطرطور الحار.</td></tr>
+
+                    <tr><td><input type="checkbox"></td><td><button onclick="toggleDetails('d2')">عرض</button></td><td>150000</td><td>مشاوي مشكلة</td><td>GR-002</td></tr>
+                    <tr id="d2" style="display: none;"><td colspan="5"><img src="images/grill.jpg" width="180"><br><b>التفاصيل:</b> تشكيلة من الكباب والشيش طاووق واللحم المشوي على الطريقة الحمصية.</td></tr>
+
+                    <tr><td><input type="checkbox"></td><td><button onclick="toggleDetails('d3')">عرض</button></td><td>45000</td><td>صحن مقبلات</td><td>AP-003</td></tr>
+                    <tr id="d3" style="display: none;"><td colspan="5"><img src="images/appetizers.jpg" width="180"><br><b>التفاصيل:</b> حمص بطحينة، متبل باذنجان، تبولة خضراء، وبابا غنوج.</td></tr>
+
+                    <tr><td><input type="checkbox"></td><td><button onclick="toggleDetails('d4')">عرض</button></td><td>75000</td><td>بروستد مقرمش</td><td>BR-004</td></tr>
+                    <tr id="d4" style="display: none;"><td colspan="5"><img src="images/broasted.jpg" width="180"><br><b>التفاصيل:</b> دجاج بروستد ذهبي مقرمش يقدم مع البطاطا المقلية والثومية.</td></tr>
+
+                    <tr><td><input type="checkbox"></td><td><button onclick="toggleDetails('d5')">عرض</button></td><td>45000</td><td>وجبة شاورما دجاج</td><td>SH-005</td></tr>
+                    <tr id="d5" style="display: none;"><td colspan="5"><img src="images/shawarma.jpg" width="180"><br><b>التفاصيل:</b> شاورما دجاج بخبز الصاج المحمص مع الكريم ثوم والمخلل.</td></tr>
+                </tbody>
+            </table>
+
+            <div style="text-align: center; margin-top: 50px; margin-bottom: 50px;">
+                <a href="Form.html" style="
+                    display: inline-block;
+                    text-decoration: none;
+                    background-color: #27ae60;
+                    color: white;
+                    padding: 15px 45px;
+                    border-radius: 8px;
+                    font-weight: bold;
+                    font-size: 18px;
+                    box-shadow: 0 4px #1e8449;">
+                    متابعة لإرسال الطلب
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 مطعم لؤلؤة حمص - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
